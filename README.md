@@ -274,7 +274,7 @@ docker compose -f compose.yaml up
 | ------------------------ | -------------------- | ---------------------------------- |
 | `VITE_API_URL`           | Backend API base URL | `http://localhost:8080`            |
 | `VITE_WS_URL`            | WebSocket base URL   | `ws://localhost:8080`              |
-| `VITE_LIVEKIT_CLOUD_URL` | LiveKit server URL   | `wss://your-project.livekit.cloud` |
+| `VITE_LIVEKIT_CLOUD_URL` | LiveKit server URL   | `wss://project.livekit.cloud` |
 
 ### Server
 
@@ -282,8 +282,8 @@ docker compose -f compose.yaml up
 | -------------------- | --------------------------------- | ----------------------------------- |
 | `JWT_SECRET`         | Secret key for signing JWT tokens | `your-secret-key`                   |
 | `REDIS_URL`          | Redis connection string           | `redis:6379`                        |
-| `RMQ_URL`            | RabbitMQ connection string        | `amqp://guest:guest@rabbitmq:5672/` |
-| `LIVEKIT_URL`        | LiveKit server URL                | `wss://your-project.livekit.cloud`  |
+| `RMQ_URL`            | RabbitMQ connection string        | `amqp://guest:guest@rabbitmq:port/` |
+| `LIVEKIT_URL`        | LiveKit server URL                | `wss://project.livekit.cloud`  |
 | `LIVEKIT_API_KEY`    | LiveKit API key                   | `APIxxxxxxx`                        |
 | `LIVEKIT_API_SECRET` | LiveKit API secret                | `your-api-secret`                   |
 
